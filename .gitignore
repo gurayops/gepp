@@ -140,5 +140,8 @@ cython_debug/
 # Editor
 .vscode/
 
+# Claude Code settings
+.claude/*
+
 # Project
 kubeconfig
